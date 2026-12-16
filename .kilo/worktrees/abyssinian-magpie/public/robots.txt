@@ -1,0 +1,11 @@
+# Analytics Globe - robots.txt
+# https://www.robotstxt.org/robotstxt.html
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://analytics-globe.com/sitemap.xml
+
+# Block API routes from indexing
+Disallow: /api/
